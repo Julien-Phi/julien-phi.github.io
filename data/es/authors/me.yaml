@@ -143,7 +143,13 @@ awards:
     awarder: Synopsys, PUCMM
     date: "2025-01-01"
     icon: hero/cpu-chip
-  - title: Certificaciones Professional Scrum Master I y Product Owner I
-    awarder: Curso de formación Scrum
+  - title: Certificaciones Professional Scrum Master I (PSM I) y Professional Scrum Product Owner I (PSPO I)
+    awarder: skills4all.com
     date: "2024-01-01"
+    summary: Curso de formación Scrum (3 meses).
     icon: hero/check-badge
+  - title: Certificación de gestión
+    awarder: lecolefrancaise.fr
+    date: "2021-01-01"
+    summary: Curso de formación en gestión (1 mes).
+    icon: hero/briefcase
