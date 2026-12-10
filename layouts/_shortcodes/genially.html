@@ -1,0 +1,34 @@
+{{- /*
+  Embed a Genially presentation (responsive 16:9) with an accessible title
+  and a text link to open it in a new tab.
+
+  Usage in a Markdown page:
+    {{< genially id="6567961a99f19e00146c94c0" title="Portafolio DPU: presentación interactiva" >}}
+
+  Parameters
+    id     : the code at the end of the Genially "view" link (https://view.genially.com/<id>)
+    title  : short description read by screen readers (recommended)
+    ratio  : height/width in percent, default 56.25 (16:9); use 75 for 4:3
+*/ -}}
+{{- $id := .Get "id" -}}
+{{- if not $id -}}{{ errorf "genially shortcode: missing id at %s" .Position }}{{- end -}}
+{{- $lang := .Page.Language.Lang -}}
+{{- $defaults := dict "es" "Presentación interactiva (Genially)" "fr" "Présentation interactive (Genially)" "en" "Interactive presentation (Genially)" -}}
+{{- $open := dict "es" "Abrir la presentación en una pestaña nueva" "fr" "Ouvrir la présentation dans un nouvel onglet" "en" "Open the presentation in a new tab" -}}
+{{- $title := .Get "title" | default (index $defaults $lang) | default (index $defaults "en") -}}
+{{- $ratio := .Get "ratio" | default "56.25" -}}
+{{- $url := printf "https://view.genially.com/%s" $id -}}
+<figure class="not-prose my-8">
+  <div style="position: relative; width: 100%; padding-bottom: {{ $ratio | safeCSS }}%; height: 0; overflow: hidden; border-radius: 0.75rem;">
+    <iframe
+      src="{{ $url }}"
+      title="{{ $title }}"
+      loading="lazy"
+      allowfullscreen
+      style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"
+    ></iframe>
+  </div>
+  <figcaption style="margin-top: 0.5rem; font-size: 0.875rem;">
+    <a href="{{ $url }}" target="_blank" rel="noopener">{{ index $open $lang | default (index $open "en") }}</a>
+  </figcaption>
+</figure>

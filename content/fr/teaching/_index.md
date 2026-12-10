@@ -33,7 +33,7 @@ sections:
       description: 'Portfolio numérique : preuves par module, projets, résultats et réflexions.'
     - name: Certification internationale d'enseignant en ingénierie (Ing.Paed.IGIP)
       icon: hero/globe-americas
-      description: 'Programme de la PUCMM accrédité par la Société internationale de pédagogie de l''ingénieur (IGIP). En cours : projet final à réaliser.'
+      description: 'Programme de la PUCMM menant à la certification Ing.Paed.IGIP de la Société internationale de pédagogie de l''ingénieur. En cours : derniers modules et article final à réaliser.'
     - name: Microcertification en Conception universelle de l'apprentissage (DUA 3.0)
       icon: hero/light-bulb
       description: Refonte inclusive d'un TP d'Électronique I et de son évaluation selon la Conception universelle de l'apprentissage 3.0. Portfolio final.
@@ -75,6 +75,25 @@ sections:
     card:
       css_class: bg-secondary-700
       css_style: ''
+    spacing:
+      padding:
+      - 2.5rem
+      - 1rem
+      - 2.5rem
+      - 1rem
+- block: cta-card
+  content:
+    title: Portfolio de la certification Ing.Paed.IGIP (PCEII)
+    text: 'Travaux du programme de certification de la PUCMM : conception par compétences, TIC et IA, travail en équipe, apprentissage par projet, communication, pensée critique et créative (en cours ; texte intégral en espagnol).'
+    button:
+      text: Lire le portfolio IGIP
+      url: /fr/teaching/igip/
+      icon: hero/arrow-right
+  design:
+    card:
+      css_class: bg-zinc-800
+      css_style: ''
+      text_color: light
     spacing:
       padding:
       - 2.5rem

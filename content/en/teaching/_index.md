@@ -33,7 +33,7 @@ sections:
       description: 'Digital portfolio: evidence by module, projects, results and reflections.'
     - name: International Engineering Educator Certification (Ing.Paed.IGIP)
       icon: hero/globe-americas
-      description: 'PUCMM program accredited by the International Society for Engineering Pedagogy (IGIP). In progress: final project pending.'
+      description: 'PUCMM program leading to the Ing.Paed.IGIP certification of the International Society for Engineering Pedagogy. In progress: remaining modules and final article pending.'
     - name: Micro-credential in Universal Design for Learning (DUA 3.0)
       icon: hero/light-bulb
       description: Inclusive redesign of a first-year electronics laboratory practical and its assessment with Universal Design for Learning 3.0. Final portfolio.
@@ -75,6 +75,25 @@ sections:
     card:
       css_class: bg-secondary-700
       css_style: ''
+    spacing:
+      padding:
+      - 2.5rem
+      - 1rem
+      - 2.5rem
+      - 1rem
+- block: cta-card
+  content:
+    title: Engineering Educator certification (Ing.Paed.IGIP) portfolio
+    text: 'Work from the PUCMM certification program: competency-based design, ICT and AI, teamwork, project-based learning, communication, critical and creative thinking (in progress; full text in Spanish).'
+    button:
+      text: Read the IGIP portfolio
+      url: /teaching/igip/
+      icon: hero/arrow-right
+  design:
+    card:
+      css_class: bg-zinc-800
+      css_style: ''
+      text_color: light
     spacing:
       padding:
       - 2.5rem

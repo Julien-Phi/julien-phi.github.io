@@ -24,6 +24,14 @@ en:
       - name: Experience
         pageRef: /experience
         weight: 50
+      # Uncomment the 3 lines below (remove '# ') once the first reflection is online:
+      # - name: Reflections
+      #   pageRef: /reflections
+      #   weight: 45
+      # Uncomment the 3 lines below (remove '# ') once the first media item is online:
+      # - name: Media
+      #   pageRef: /media
+      #   weight: 55
       - name: Services
         pageRef: /services
         weight: 60
@@ -50,6 +58,14 @@ es:
       - name: Trayectoria
         pageRef: /experience
         weight: 50
+      # Uncomment the 3 lines below (remove '# ') once the first reflection is online:
+      # - name: Reflexiones
+      #   pageRef: /reflections
+      #   weight: 45
+      # Uncomment the 3 lines below (remove '# ') once the first media item is online:
+      # - name: Medios
+      #   pageRef: /media
+      #   weight: 55
       - name: Servicios
         pageRef: /services
         weight: 60
@@ -76,6 +92,14 @@ fr:
       - name: Parcours
         pageRef: /experience
         weight: 50
+      # Uncomment the 3 lines below (remove '# ') once the first reflection is online:
+      # - name: Réflexions
+      #   pageRef: /reflections
+      #   weight: 45
+      # Uncomment the 3 lines below (remove '# ') once the first media item is online:
+      # - name: Médias
+      #   pageRef: /media
+      #   weight: 55
       - name: Services
         pageRef: /services
         weight: 60

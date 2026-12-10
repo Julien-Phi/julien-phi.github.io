@@ -18,17 +18,17 @@ toc: true
 | **Experiencia rediseñada** | Práctica 1 «Uso del osciloscopio con circuitos RC en DC» y la evaluación de sus resultados |
 | **Fecha** | Diciembre de 2026 |
 
-Este portafolio reúne las evidencias que construí en los módulos 0 a 6 y explica, para cada decisión, qué barrera atiende, qué cambió y cómo sabré si funciona.
+Este portafolio reúne las evidencias que construí en los módulos 0 a 6 (cada una se puede descargar en PDF accesible) y explica, para cada decisión, qué barrera atiende, qué cambió y cómo sabré si funciona.
 
-| Módulo | Evidencia | Dónde se usa en este portafolio |
+| Módulo | Evidencia (PDF) | Dónde se usa en este portafolio |
 | --- | --- | --- |
-| 0. Proyecto | Ficha inicial del proyecto | [1. Contextualización](#1-contextualización-de-la-experiencia) |
-| 1. Diagnóstico | Mapa de barreras y oportunidades | [2. Diagnóstico de barreras](#2-diagnóstico-de-barreras) |
-| 2. Recursos | Hoja de instrucción rediseñada (versión 7) | [3. Recursos y representación](#3-recursos-y-representación) |
-| 3. Actividades | Actividad inclusiva rediseñada y su consigna | [4. Actividades y formas de expresión](#4-actividades-y-formas-de-expresión) |
-| 4. Compromiso | Plan de compromiso y participación | [5. Estrategias de compromiso](#5-estrategias-de-compromiso) |
-| 5. Evaluación | Rediseño de la evaluación y rúbrica adaptada | [6. Evaluación inclusiva](#6-evaluación-inclusiva) |
-| 6. Integración | Mapa de la experiencia integrada | [8. Justificación](#8-justificación-de-las-decisiones) y [9. Plan de implementación](#9-plan-de-implementación) |
+| 0. Proyecto | [Ficha inicial del proyecto](DUA_M0_Ficha_inicial_proyecto.pdf) | [1. Contextualización](#1-contextualización-de-la-experiencia) |
+| 1. Diagnóstico | [Mapa de barreras y oportunidades](DUA_M1_Mapa_barreras_oportunidades.pdf) | [2. Diagnóstico de barreras](#2-diagnóstico-de-barreras) |
+| 2. Recursos | [Ficha de análisis y rediseño del recurso](DUA_M2_Analisis_rediseno_recurso.pdf) | [3. Recursos y representación](#3-recursos-y-representación) |
+| 3. Actividades | [Actividad inclusiva rediseñada y su consigna](DUA_M3_Actividad_inclusiva.pdf) | [4. Actividades y formas de expresión](#4-actividades-y-formas-de-expresión) |
+| 4. Compromiso | [Plan de compromiso y participación](DUA_M4_Plan_compromiso.pdf) | [5. Estrategias de compromiso](#5-estrategias-de-compromiso) |
+| 5. Evaluación | [Rediseño de la evaluación y rúbrica adaptada](DUA_M5_Rediseno_evaluacion.pdf) | [6. Evaluación inclusiva](#6-evaluación-inclusiva) |
+| 6. Integración | [Mapa de la experiencia integrada](DUA_M6_Mapa_experiencia_integrada.pdf) | [8. Justificación](#8-justificación-de-las-decisiones) y [9. Plan de implementación](#9-plan-de-implementación) |
 
 ## 1. Contextualización de la experiencia
 
@@ -59,7 +59,7 @@ Al final de la práctica, las y los estudiantes deben ser capaces de:
 
 Observaba dos situaciones concretas. Primero, la mayoría llegaba a la sesión **sin preparación**: la introducción oral del docente era su primer contacto con el tema y, durante el montaje, muchos no sabían qué debían observar ni por qué. Segundo, el **análisis de los resultados quedaba superficial**: el objetivo implícito era obtener los valores y terminar; en los informes se reportaban los valores sin interpretarlos ni compararlos con el cálculo teórico o con la simulación.
 
-*Evidencia: Ficha inicial del proyecto (Módulo 0), versión revisada del 25 de noviembre de 2026.*
+*Evidencia: [Ficha inicial del proyecto (Módulo 0, PDF)](DUA_M0_Ficha_inicial_proyecto.pdf), versión revisada del 25 de noviembre de 2026.*
 
 ## 2. Diagnóstico de barreras
 
@@ -96,7 +96,7 @@ El diagnóstico se apoya en mis observaciones durante las sesiones (llegada sin 
 2. Hacer explícita la metodología de medida y de análisis (incertidumbre, comparación teoría–medida–simulación).
 3. Abrir otras formas de comunicar los resultados y hacer visible la comprensión individual.
 
-*Evidencia: Mapa inicial de barreras y oportunidades (Módulo 1).*
+*Evidencia: [Mapa inicial de barreras y oportunidades (Módulo 1, PDF)](DUA_M1_Mapa_barreras_oportunidades.pdf).*
 
 ## 3. Recursos y representación
 
@@ -145,7 +145,7 @@ Los objetivos, el circuito, los valores de los componentes, los instrumentos y e
 
 **El costo del rediseño.** La hoja pasa de 1 a 15 páginas, lo que aumenta la carga de lectura. Para compensarlo, las instrucciones clave están en negrita, la teoría se limita a lo esencial y la parte V es opcional. Descarté producir versiones alternativas completas (audio o video): un único documento accesible, que se puede ampliar, buscar y leer con un lector de pantalla, atiende las barreras identificadas.
 
-*Evidencia: Ficha de análisis y rediseño del recurso (Módulo 2); hoja original y hoja versión 7.*
+*Evidencia: [Ficha de análisis y rediseño del recurso (Módulo 2, PDF)](DUA_M2_Analisis_rediseno_recurso.pdf); [hoja original manuscrita (PDF)](/docs/curso-iel222/Practica1_IEL222P_original_manuscrita.pdf); la versión 7 se muestra en el anexo 2 de la ficha.*
 
 ## 4. Actividades y formas de expresión
 
@@ -186,7 +186,7 @@ Además, **cada integrante explica en un minuto, en la mesa**, un aspecto del m�
 
 Los apoyos son graduados y orientan sin resolver: plantilla del plan de medida, lista de verificación ligada a los criterios, guía de presentación oral y de video, **ejemplo anotado** de análisis con otros valores (muestra el nivel de razonamiento esperado sin dar la respuesta) y plantilla de tabla de incertidumbre. Las herramientas de análisis son libres (hoja de cálculo, Python, MATLAB o a mano) y los datos del osciloscopio pueden exportarse por USB.
 
-*Evidencia: Ficha de rediseño de la actividad inclusiva (Módulo 3), con la consigna final y los anexos A a F.*
+*Evidencia: [Ficha de rediseño de la actividad inclusiva (Módulo 3, PDF)](DUA_M3_Actividad_inclusiva.pdf), con la consigna final y los anexos A a F.*
 
 ## 5. Estrategias de compromiso
 
@@ -216,7 +216,7 @@ Las elecciones cambian el camino, no el destino: punto de partida del plan de me
 
 Una autoevaluación breve al final del trabajo previo, una pausa de equipo a mitad de sesión («¿todos hemos rotado?, ¿cómo vamos con el tiempo?») y un **boleto de salida** de 3 minutos: qué entendí hoy, qué dificultad encontré y cómo la abordé, qué apoyo necesito. Reviso los boletos cada semana para ajustar la sesión siguiente.
 
-*Evidencia: Plan de compromiso y participación (Módulo 4), con los acuerdos de equipo, el boleto de salida y la guía de diagnóstico de fallos.*
+*Evidencia: [Plan de compromiso y participación (Módulo 4, PDF)](DUA_M4_Plan_compromiso.pdf), con los acuerdos de equipo, el boleto de salida y la guía de diagnóstico de fallos.*
 
 ## 6. Evaluación inclusiva
 
@@ -259,7 +259,7 @@ Un ejemplo de retroalimentación sobre el criterio 4:
 
 Las opciones cambian el medio, no el constructo: el mismo contenido obligatorio, el mismo anexo de datos y la misma rúbrica para las tres. El criterio de mayor peso sigue siendo la interpretación científica, y la explicación individual añade una exigencia que antes no existía: cada integrante debe poder justificar el método. La comunicación escrita técnica sigue trabajándose en las demás prácticas del curso.
 
-*Evidencia: Rediseño del sistema de evaluación (Módulo 5), con la rúbrica adaptada, la escala formativa y las preguntas del Hito 2.*
+*Evidencia: [Rediseño del sistema de evaluación (Módulo 5, PDF)](DUA_M5_Rediseno_evaluacion.pdf), con la rúbrica adaptada, la escala formativa y las preguntas del Hito 2.*
 
 ## 7. Criterios de accesibilidad
 
@@ -286,7 +286,7 @@ La práctica no usa materiales audiovisuales propios. En la opción C (video nar
 
 Publiqué el portafolio como página web para que pueda leerse en cualquier dispositivo, con un lector de pantalla y en modo claro u oscuro. Tiene una jerarquía real de títulos, una tabla de contenidos, tablas con fila de encabezado, enlaces descriptivos y texto alternativo en las tres imágenes; no contiene datos que identifiquen a estudiantes. Lo revisé con el verificador automático axe-core (criterios WCAG 2.1, niveles A y AA), en modo claro y en modo oscuro, y corregí la única incidencia detectada (el nombre accesible del botón de idioma no incluía el texto visible). Una verificación automática no sustituye una revisión con personas usuarias de lectores de pantalla.
 
-*Evidencia: sección C de la Ficha del Módulo 2 (comprobación de accesibilidad); hoja versión 7 en Word y PDF etiquetado; informe del verificador axe-core sobre esta página (0 incidencias).*
+*Evidencia: sección C de la [ficha del Módulo 2 (PDF)](DUA_M2_Analisis_rediseno_recurso.pdf) (comprobación de accesibilidad); informe del verificador axe-core sobre esta página (0 incidencias). Los documentos descargables de este portafolio son PDF etiquetados, con texto seleccionable y estructura de títulos.*
 
 ## 8. Justificación de las decisiones
 
@@ -355,7 +355,7 @@ No requiere recursos adicionales: pizarra, tarjetas, formularios y documentos ya
 
 Después de la primera implementación revisaré el tiempo real de cada momento de la sesión y la calidad de las explicaciones del Hito 2 antes de llevar el formato a las demás prácticas del laboratorio de Electrónica I, y luego a Electrónica II (IEL-321-P) y a Sistemas Electrónicos Lineales (IEL-325-P).
 
-*Evidencia: Mapa de la experiencia integrada (Módulo 6); hoja de instrucción versión 8.*
+*Evidencia: [Mapa de la experiencia integrada (Módulo 6, PDF)](DUA_M6_Mapa_experiencia_integrada.pdf); [hoja de instrucción versión 8 (PDF)](/docs/curso-iel222/Practica1_IEL222P_v8.pdf).*
 
 ## 10. Reflexión profesional
 
@@ -385,4 +385,14 @@ Implementar la hoja versión 8 en la Práctica 1 del próximo ciclo, con el guio
 - OpenStax. *Física universitaria, volumen 2*, sección 10.5 «Circuitos RC» (acceso libre en línea).
 - LibreTexts. *Análisis de circuitos eléctricos de CC: un enfoque práctico*, sección 8.4 «Respuesta transitoria de circuitos RC» (acceso libre en línea).
 
-**Evidencias de los módulos** (documentos de trabajo, no publicados en esta página): ficha inicial del proyecto (Módulo 0); mapa inicial de barreras y oportunidades (Módulo 1); ficha de análisis y rediseño del recurso, con la hoja original y la hoja versión 7 (Módulo 2); ficha de rediseño de la actividad inclusiva, con sus anexos (Módulo 3); plan de compromiso y participación (Módulo 4); rediseño del sistema de evaluación (Módulo 5); mapa de la experiencia integrada (Módulo 6); hoja de instrucción versión 8.
+**Evidencias de los módulos (PDF):**
+
+- [Módulo 0. Ficha inicial del proyecto](DUA_M0_Ficha_inicial_proyecto.pdf)
+- [Módulo 1. Mapa inicial de barreras y oportunidades](DUA_M1_Mapa_barreras_oportunidades.pdf)
+- [Módulo 2. Ficha de análisis y rediseño del recurso](DUA_M2_Analisis_rediseno_recurso.pdf)
+- [Módulo 3. Ficha de rediseño de la actividad inclusiva](DUA_M3_Actividad_inclusiva.pdf)
+- [Módulo 4. Plan de compromiso y participación](DUA_M4_Plan_compromiso.pdf)
+- [Módulo 5. Rediseño del sistema de evaluación](DUA_M5_Rediseno_evaluacion.pdf)
+- [Módulo 6. Mapa de la experiencia integrada](DUA_M6_Mapa_experiencia_integrada.pdf)
+
+**Recursos del curso (PDF):** [hoja de instrucción original de la Práctica 1](/docs/curso-iel222/Practica1_IEL222P_original_manuscrita.pdf) y [hoja de instrucción versión 8](/docs/curso-iel222/Practica1_IEL222P_v8.pdf).

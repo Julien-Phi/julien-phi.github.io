@@ -31,6 +31,26 @@ mounts:
   - source: content/shared/publications
     target: content/publications
     lang: fr
+  # Media (press articles, interviews, talks) shared by the three languages
+  - source: content/shared/media
+    target: content/media
+    lang: en
+  - source: content/shared/media
+    target: content/media
+    lang: es
+  - source: content/shared/media
+    target: content/media
+    lang: fr
+  # Reflections (short articles) shared by the three languages
+  - source: content/shared/reflections
+    target: content/reflections
+    lang: en
+  - source: content/shared/reflections
+    target: content/reflections
+    lang: es
+  - source: content/shared/reflections
+    target: content/reflections
+    lang: fr
   - source: hugo-blox/blox/community
     target: layouts/_partials/blox/community/
     files:

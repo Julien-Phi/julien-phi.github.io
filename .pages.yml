@@ -1,0 +1,136 @@
+# Configuration of Pages CMS (https://app.pagescms.org), a free visual editor for this repository.
+# It adds forms to create and edit media items, reflections and publications.
+# The other pages (home, portfolios, services…) are edited directly on GitHub (pencil icon),
+# because they contain blocks and tables that a visual editor could rewrite.
+
+content:
+  - name: media
+    label: Médias (articles, interviews)
+    type: collection
+    path: content/shared/media
+    filename: '{year}-{month}-{primary}/index.md'
+    create:
+      label: Ajouter un média
+    fields:
+      - name: title
+        label: Titre
+        type: string
+        required: true
+      - name: date
+        label: Date de publication
+        type: date
+        required: true
+      - name: summary
+        label: Résumé
+        description: "Le nom du média, puis une phrase. Exemple : « El Día. Entrevista sobre el primer microchip universitario. »"
+        type: text
+      - name: external_link
+        label: Lien vers l'article, la vidéo ou l'émission
+        type: string
+      - name: tags
+        label: Type
+        description: "Un seul mot : Artículo, Entrevista, Video, Podcast ou Conferencia."
+        type: string
+        list: true
+      - name: draft
+        label: Brouillon (cochez pour ne pas publier)
+        type: boolean
+        default: false
+
+  - name: reflections
+    label: Réflexions (articles courts)
+    type: collection
+    path: content/shared/reflections
+    filename: '{year}-{month}-{primary}/index.md'
+    create:
+      label: Écrire une réflexion
+    fields:
+      - name: title
+        label: Titre
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+      - name: summary
+        label: Résumé (une ou deux phrases)
+        type: text
+      - name: tags
+        label: Mots-clés
+        type: string
+        list: true
+      - name: draft
+        label: Brouillon (cochez pour ne pas publier)
+        type: boolean
+        default: false
+      - name: body
+        label: Texte
+        type: rich-text
+
+  - name: publications
+    label: Publications
+    type: collection
+    path: content/shared/publications
+    filename: '{year}-{primary}/index.md'
+    create:
+      label: Ajouter une publication
+    fields:
+      - name: title
+        label: Titre
+        type: string
+        required: true
+      - name: authors
+        label: Auteurs
+        description: "Un auteur par ligne, dans l'ordre. Écrivez « me » pour vous-même."
+        type: string
+        list: true
+      - name: date
+        label: Date (l'année suffit, par exemple 2027-01-01)
+        type: date
+        required: true
+      - name: publication_types
+        label: Type
+        description: "article-journal (revue), paper-conference (congrès) ou thesis (thèse)."
+        type: string
+        list: true
+      - name: publication
+        label: Revue ou congrès
+        type: object
+        fields:
+          - name: name
+            label: Nom complet (revue, volume, pages, année)
+            type: string
+      - name: peer_reviewed
+        label: Évalué par des pairs
+        type: boolean
+        default: true
+      - name: summary
+        label: Note courte (par exemple « Journal article »)
+        type: string
+      - name: hugoblox
+        label: Identifiants
+        type: object
+        fields:
+          - name: ids
+            label: DOI
+            type: object
+            fields:
+              - name: doi
+                label: DOI (sans https://doi.org/)
+                type: string
+      - name: links
+        label: Liens
+        type: object
+        list: true
+        fields:
+          - name: type
+            label: Type de lien (source, pdf, code…)
+            type: string
+          - name: url
+            label: Adresse
+            type: string
+      - name: featured
+        label: Mettre en avant sur la page d'accueil
+        type: boolean
+        default: false

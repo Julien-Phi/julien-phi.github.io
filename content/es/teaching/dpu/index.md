@@ -38,7 +38,7 @@ Me propuse usar esta fortaleza de tres maneras: combinar la explicación matemá
 
 La inteligencia que quiero desarrollar es la interpersonal, para mediar mejor en el trabajo en equipo de mis estudiantes y para animar conferencias.
 
-*Evidencia: Test de inteligencias múltiples (semana 5).*
+*Evidencia: [Test de inteligencias múltiples (semana 5, PDF)](DPU_M2_Test_inteligencias_multiples.pdf).*
 
 #### Actividad 2 (semana 4): un estudio de caso con Bloom, aprendizaje activo y DUA
 
@@ -48,7 +48,7 @@ La inteligencia que quiero desarrollar es la interpersonal, para mediar mejor en
 
 En la práctica, los equipos eligen entre doce casos, el vocabulario técnico se explica en la consigna y el trabajo se apoya en LTspice y Teams.
 
-*Evidencia: Entrega de la actividad 2, semana 4.*
+*Evidencia: [Entrega de la actividad 2, semana 4 (PDF)](DPU_M2_Actividad2_aprendizaje_activo.pdf).*
 
 ### Módulo III: Diseño Instruccional y Planificación del Aprendizaje (semana 7)
 
@@ -60,7 +60,7 @@ En la práctica, los equipos eligen entre doce casos, el vocabulario técnico se
 
 La guía me obligó a planificar desde la evaluación y no desde el temario. También hizo visibles los puntos de sobrecarga: la semana 10 reúne la defensa del caso, el inicio de la Unidad V y el lanzamiento del proyecto, y debo aligerarla.
 
-*Evidencia: Guía de Planificación de los Aprendizajes, versión 4.*
+*Evidencia: [Guía de Planificación de los Aprendizajes, versión 4 (PDF)](DPU_M3_Guia_planificacion_IEL222T_v4.pdf).*
 
 ### Módulo IV: Metodologías Innovadoras y Tecnología Educativa (semanas 8 a 10)
 
@@ -82,7 +82,7 @@ Me fijé tres metas: explorar la gamificación, desarrollar un aprendizaje más 
 
 En Electrónica I los estudiantes deben dominar primero los modelos del diodo y del BJT, y luego relacionar un síntoma con un parámetro físico. Por eso el estudio de casos conviene a las unidades II a IV, con un docente guía activo, y la lógica de diseño abierto al proyecto integrador. Para atender la diversidad del grupo, combino roles diferenciados en los equipos y la elección del formato de entrega en el laboratorio.
 
-*Evidencia: Cuadro comparativo ABP / estudio de casos.*
+*Evidencia: [Cuadro comparativo ABP / estudio de casos (PDF)](DPU_M4_Cuadro_comparativo_ABP_estudio_casos.pdf).*
 
 #### Aula virtual de Electrónica I en la PVA
 
@@ -94,7 +94,7 @@ En Electrónica I los estudiantes deben dominar primero los modelos del diodo y 
 
 La plataforma también me sirve para cerrar el ciclo de retroalimentación: amplié la sección de aproximación de estados casi estacionarios de la Unidad I a partir de las preguntas del sondeo de fin de sesión. El desafío es el tiempo que exige mantener las versiones al día.
 
-*Evidencia: Capturas de pantalla de la PVA de Electrónica I.*
+*Evidencia: [Capturas de pantalla de la PVA de Electrónica I (PDF)](DPU_M4_Aula_virtual_PVA_capturas.pdf).*
 
 #### Inteligencia artificial generativa: simulación interactiva del BJT
 
@@ -106,7 +106,7 @@ Lo más instructivo fue el proceso: la primera versión no era físicamente corr
 
 También me hizo repensar la evaluación: como los estudiantes usan la IA en sus informes, ahora pido evidencias individuales producidas en sesión, como la explicación oral del Hito 2 en la Práctica 1.
 
-*Evidencia: Entrega del trabajo IA; archivo HTML de la simulación.*
+*Evidencia: [Entrega del trabajo IA, con capturas de la simulación (PDF)](DPU_M4_IA_simulacion_BJT.pdf).*
 
 ### Módulo V: Evaluación Auténtica y Retroalimentación (semanas 10 y 11)
 
@@ -118,7 +118,7 @@ También me hizo repensar la evaluación: como los estudiantes usan la IA en sus
 
 Aprendí a escribir descriptores observables (± 10 % sobre los síntomas, al menos dos directivas SPICE avanzadas, 14 a 16 minutos de exposición). Reducen la subjetividad y convierten la rúbrica en una guía de trabajo que se entrega desde el lanzamiento.
 
-*Evidencia: Instrumento de evaluación IEL222T – Estudio de caso.*
+*Evidencia: [Instrumento de evaluación IEL222T – Estudio de caso (PDF)](DPU_M5_Rubrica_estudio_caso.pdf).*
 
 #### Estrategias de retroalimentación
 
@@ -130,7 +130,7 @@ Aprendí a escribir descriptores observables (± 10 % sobre los síntomas, al me
 - En el estudio de caso, la Luz Verde sobre el modelo de simulación y la auditoría entre equipos 2-2-1 (2 preguntas críticas, 2 puntos fuertes, 1 mejora accionable).
 - En la clase teórica, el sondeo de fin de sesión, cuyas respuestas ajustan la sesión siguiente.
 
-*Evidencia: Práctica 1 v8.1 (sección «Cómo se evalúa esta práctica»); consigna del estudio de caso v6.*
+*Evidencia: [Práctica 1, versión 8 (PDF)](/docs/curso-iel222/Practica1_IEL222P_v8.pdf), sección «Cómo se evalúa esta práctica»; [consigna del estudio de caso v6 (PDF)](/docs/curso-iel222/Curso_IEL222T_Estudio_de_caso_consigna_v6.pdf).*
 
 ## 3. Portafolio de proyectos
 
@@ -144,7 +144,7 @@ Tres proyectos de mis cursos muestran cómo cambió mi práctica. El estudio de 
 
 El cambio común a los tres es el mismo: pasé de describir lo que el estudiante debe hacer a organizar cuándo recibe retroalimentación y cómo demuestra su aporte individual.
 
-*Evidencia: TP1 manuscrita; Práctica 1 v8.1; consigna del estudio de caso v6; descripción del proyecto v2.*
+*Evidencia: [TP1 manuscrita (PDF)](/docs/curso-iel222/Practica1_IEL222P_original_manuscrita.pdf); [Práctica 1, versión 8 (PDF)](/docs/curso-iel222/Practica1_IEL222P_v8.pdf); [consigna del estudio de caso v6 (PDF)](/docs/curso-iel222/Curso_IEL222T_Estudio_de_caso_consigna_v6.pdf); [descripción del proyecto integrador v2 (PDF)](/docs/curso-iel222/Curso_IEL222T_Proyecto_integrador_v2.pdf).*
 
 ### Resultados y testimonios
 
@@ -173,7 +173,7 @@ Estos datos tienen límites: las cohortes son pequeñas, la de 1920 partía de u
 
 Los estudiantes también me señalan qué mejorar: distinguir lo esencial de lo complementario, ordenar mejor los cálculos en la pizarra, aumentar las actividades interactivas y guiar más en el laboratorio.
 
-*Evidencia: Propuesta Bono de Innovación IEL222; Anexo E (encuestas anonimizadas); informe de evaluación profesoral del ciclo 1920.*
+*Evidencia: Propuesta Bono de Innovación IEL222; Anexo E (encuestas anonimizadas); informe de evaluación profesoral del ciclo 1920. Son documentos internos: aquí solo se publican sus cifras y comentarios anónimos.*
 
 ## 4. Ruta de aprendizaje y desarrollo profesional
 
