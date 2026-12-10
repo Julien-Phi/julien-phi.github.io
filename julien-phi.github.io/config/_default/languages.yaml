@@ -1,0 +1,81 @@
+# Languages: English (default, site root), Spanish (/es/), French (/fr/)
+# Content lives in content/en, content/es and content/fr (see module.yaml mounts).
+# Publications are shared by the three languages (content/shared/publications).
+
+en:
+  locale: en-us
+  label: English
+  weight: 1
+  title: Julien Philippe
+  menus:
+    main:
+      - name: Home
+        pageRef: /
+        weight: 10
+      - name: Research
+        pageRef: /research
+        weight: 20
+      - name: Publications
+        pageRef: /publications
+        weight: 30
+      - name: Teaching
+        pageRef: /teaching
+        weight: 40
+      - name: Experience
+        pageRef: /experience
+        weight: 50
+      - name: Services
+        pageRef: /services
+        weight: 60
+
+es:
+  locale: es
+  label: Español
+  weight: 2
+  title: Julien Philippe
+  menus:
+    main:
+      - name: Inicio
+        pageRef: /
+        weight: 10
+      - name: Investigación
+        pageRef: /research
+        weight: 20
+      - name: Publicaciones
+        pageRef: /publications
+        weight: 30
+      - name: Docencia
+        pageRef: /teaching
+        weight: 40
+      - name: Trayectoria
+        pageRef: /experience
+        weight: 50
+      - name: Servicios
+        pageRef: /services
+        weight: 60
+
+fr:
+  locale: fr-fr
+  label: Français
+  weight: 3
+  title: Julien Philippe
+  menus:
+    main:
+      - name: Accueil
+        pageRef: /
+        weight: 10
+      - name: Recherche
+        pageRef: /research
+        weight: 20
+      - name: Publications
+        pageRef: /publications
+        weight: 30
+      - name: Enseignement
+        pageRef: /teaching
+        weight: 40
+      - name: Parcours
+        pageRef: /experience
+        weight: 50
+      - name: Services
+        pageRef: /services
+        weight: 60

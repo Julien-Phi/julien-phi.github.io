@@ -1,0 +1,49 @@
+############################
+## HUGO MODULES
+## Install or uninstall themes and plugins here.
+## Docs: https://gohugo.io/hugo-modules/
+############################
+
+imports:
+  - path: github.com/HugoBlox/kit/modules/integrations/netlify
+  - path: github.com/HugoBlox/kit/modules/blox
+  - path: github.com/HugoBlox/kit/modules/slides
+
+# Install any Hugo Blox within the `hugo-blox/blox/` folder
+mounts:
+  # Content per language
+  - source: content/en
+    target: content
+    lang: en
+  - source: content/es
+    target: content
+    lang: es
+  - source: content/fr
+    target: content
+    lang: fr
+  # Publications shared by the three languages
+  - source: content/shared/publications
+    target: content/publications
+    lang: en
+  - source: content/shared/publications
+    target: content/publications
+    lang: es
+  - source: content/shared/publications
+    target: content/publications
+    lang: fr
+  - source: hugo-blox/blox/community
+    target: layouts/_partials/blox/community/
+    files:
+      - '**.html'
+  - source: hugo-blox/blox/all-access
+    target: layouts/_partials/blox/
+    files:
+      - '**.html'
+  - source: hugo-blox/blox
+    target: assets/dist/community/blox/
+    files:
+      - '**.css'
+  - source: layouts
+    target: layouts
+  - source: assets
+    target: assets

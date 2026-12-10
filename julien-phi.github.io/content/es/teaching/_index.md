@@ -1,0 +1,84 @@
+---
+title: Docencia
+date: '2026-12-09'
+type: landing
+sections:
+- block: markdown
+  content:
+    title: Asignaturas en la PUCMM
+    text: '- **Electrónica I** (IEL-222-T, teoría, e IEL-222-P, laboratorio): física de semiconductores, diodos, transistores bipolares, amplificadores.
+
+      - **Electrónica II** (IEL-321).
+
+      - **Sistemas Electrónicos Lineales** (IEL-325), laboratorio.
+
+      - **Talleres** de instrumentación de laboratorio (banco Keysight) y de simulación SPICE con LTspice.
+
+
+      **Mi enfoque.** Quiero que mis estudiantes sepan calcular, simular y depurar circuitos reales. El tiempo de clase se dedica a resolver problemas: las grabaciones y las fichas metodológicas de la PVA preparan la sesión (aula invertida), los estudios de caso de ingeniería se organizan en sprints con auditorías entre pares y un proyecto integrador cierra el semestre. Las guías de laboratorio se rediseñan con el Diseño Universal para el Aprendizaje (DUA).'
+  design:
+    columns: '1'
+    spacing:
+      padding:
+      - 2.5rem
+      - 1rem
+      - 2.5rem
+      - 1rem
+- block: features
+  content:
+    title: Formación en pedagogía universitaria y de la ingeniería
+    items:
+    - name: Diplomado en Pedagogía Universitaria (DPU), PUCMM, 2026
+      icon: hero/academic-cap
+      description: 'Portafolio digital: evidencias por módulo, proyectos, resultados y reflexiones.'
+    - name: Programa de Certificación Internacional de Educador en Ingeniería (Ing.Paed.IGIP)
+      icon: hero/globe-americas
+      description: 'Programa de la PUCMM acreditado por la Sociedad Internacional de Pedagogía de la Ingeniería (IGIP). En curso: falta el proyecto final.'
+    - name: Microcredencial en Diseño Universal para el Aprendizaje (DUA 3.0)
+      icon: hero/light-bulb
+      description: Rediseño inclusivo de una práctica del laboratorio de Electrónica I y de su evaluación con el Diseño Universal para el Aprendizaje 3.0. Portafolio final.
+  design:
+    layout: grid
+    spacing:
+      padding:
+      - 2.5rem
+      - 1rem
+      - 2.5rem
+      - 1rem
+- block: cta-card
+  content:
+    title: Portafolio del Diplomado en Pedagogía Universitaria
+    text: Evidencias, proyectos, resultados y reflexiones del DPU 2026.
+    button:
+      text: Leer el portafolio
+      url: /es/teaching/dpu/
+      icon: hero/arrow-right
+  design:
+    card:
+      css_class: bg-primary-700
+      css_style: ''
+    spacing:
+      padding:
+      - 2.5rem
+      - 1rem
+      - 2.5rem
+      - 1rem
+- block: cta-card
+  content:
+    title: Portafolio de la microcredencial DUA 3.0
+    text: 'Rediseño inclusivo de la Práctica 1 del laboratorio de Electrónica I: barreras, decisiones, evaluación y plan de implementación.'
+    button:
+      text: Leer el portafolio DUA
+      url: /es/teaching/dua/
+      icon: hero/arrow-right
+  design:
+    card:
+      css_class: bg-secondary-700
+      css_style: ''
+    spacing:
+      padding:
+      - 2.5rem
+      - 1rem
+      - 2.5rem
+      - 1rem
+---

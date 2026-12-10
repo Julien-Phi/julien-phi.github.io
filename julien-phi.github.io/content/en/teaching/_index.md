@@ -1,0 +1,84 @@
+---
+title: Teaching
+date: '2026-12-09'
+type: landing
+sections:
+- block: markdown
+  content:
+    title: Courses at PUCMM
+    text: '- **Electronics I** (IEL-222-T, theory, and IEL-222-P, laboratory): semiconductor physics, diodes, bipolar transistors, amplifiers.
+
+      - **Electronics II** (IEL-321).
+
+      - **Linear Electronic Systems** (IEL-325), laboratory.
+
+      - **Workshops** on laboratory instrumentation (Keysight bench) and SPICE simulation with LTspice.
+
+
+      **My approach.** I want students to be able to calculate, simulate and debug real circuits. Class time goes to problem solving: recordings and method sheets on the virtual campus prepare the session (flipped classroom), engineering case studies are organised in sprints with peer reviews, and an integrative project closes the semester. Laboratory guides are redesigned with Universal Design for Learning (UDL).'
+  design:
+    columns: '1'
+    spacing:
+      padding:
+      - 2.5rem
+      - 1rem
+      - 2.5rem
+      - 1rem
+- block: features
+  content:
+    title: Training in university and engineering pedagogy
+    items:
+    - name: University Pedagogy Diploma (DPU), PUCMM, 2026
+      icon: hero/academic-cap
+      description: 'Digital portfolio: evidence by module, projects, results and reflections.'
+    - name: International Engineering Educator Certification (Ing.Paed.IGIP)
+      icon: hero/globe-americas
+      description: 'PUCMM program accredited by the International Society for Engineering Pedagogy (IGIP). In progress: final project pending.'
+    - name: Micro-credential in Universal Design for Learning (DUA 3.0)
+      icon: hero/light-bulb
+      description: Inclusive redesign of a first-year electronics laboratory practical and its assessment with Universal Design for Learning 3.0. Final portfolio.
+  design:
+    layout: grid
+    spacing:
+      padding:
+      - 2.5rem
+      - 1rem
+      - 2.5rem
+      - 1rem
+- block: cta-card
+  content:
+    title: University Pedagogy Diploma portfolio
+    text: Evidence, projects, results and reflections from the 2026 DPU (full text in Spanish).
+    button:
+      text: Read the portfolio
+      url: /teaching/dpu/
+      icon: hero/arrow-right
+  design:
+    card:
+      css_class: bg-primary-700
+      css_style: ''
+    spacing:
+      padding:
+      - 2.5rem
+      - 1rem
+      - 2.5rem
+      - 1rem
+- block: cta-card
+  content:
+    title: Universal Design for Learning (UDL 3.0) portfolio
+    text: 'Inclusive redesign of the Electronics I lab practical on RC circuits: barriers, decisions, assessment and implementation plan (full text in Spanish).'
+    button:
+      text: Read the UDL portfolio
+      url: /teaching/dua/
+      icon: hero/arrow-right
+  design:
+    card:
+      css_class: bg-secondary-700
+      css_style: ''
+    spacing:
+      padding:
+      - 2.5rem
+      - 1rem
+      - 2.5rem
+      - 1rem
+---

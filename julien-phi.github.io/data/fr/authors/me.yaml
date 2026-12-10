@@ -1,0 +1,149 @@
+role: Enseignant-chercheur · Microélectronique et nanotechnologies
+bio: |
+  Julien Philippe est enseignant-chercheur à la Pontificia Universidad Católica Madre y Maestra (PUCMM), où il contribue au développement de l'enseignement et de la recherche en semi-conducteurs et en microélectronique en République dominicaine. Il est membre du Laboratoire de micro et nanofabrication et de l'équipe du projet Microchip Universitario, qui a produit la première puce universitaire de République dominicaine fabriquée sur silicium. Il participe également au développement de pointes AFM à nanocônes de carbone.
+
+  Il compte plus de 15 ans d'expérience en microélectronique et nanotechnologies. Docteur de l'Université Grenoble Alpes, il a réalisé sa thèse au CEA-Leti, où il a développé des nanocapteurs (NEMS) intégrés à des circuits CMOS pour la détection de gaz et de masse. Il a ensuite été ingénieur de recherche au LAAS-CNRS (Toulouse), où il a conçu des capteurs sans fil pour environnements sévères, puis a travaillé sur la modélisation de composants électroniques chez Serma Technologies. Il a collaboré avec STMicroelectronics, EDF, Leonardo et l'Université de Cambridge, et il est auteur ou coauteur de plus de 40 publications scientifiques.
+
+  Il forme les étudiants à l'électronique, à l'instrumentation de laboratoire et à la simulation SPICE, développe des collaborations internationales, notamment avec des institutions françaises, et s'implique dans la diffusion scientifique et l'enseignement STEM.
+
+links:
+  - icon: at-symbol
+    url: mailto:jf.philippe@ce.pucmm.edu.do
+    label: Courriel
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/julien-philippe-juph/
+    label: LinkedIn
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=jDCdVKkAAAAJ
+    label: Google Scholar
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0002-1578-1693
+    label: ORCID
+  - icon: academicons/researchgate
+    url: https://www.researchgate.net/profile/Julien-Philippe
+    label: ResearchGate
+  - icon: brands/github
+    url: https://github.com/Julien-Phi
+    label: GitHub
+
+interests:
+  - Capteurs MEMS et NEMS
+  - Micro et nanofabrication
+  - Capteurs passifs sans fil (RF, ondes millimétriques)
+  - Modélisation compacte SPICE
+  - Caractérisation électrique (DC à RF)
+  - Enseignement des semi-conducteurs et de l'ingénierie
+
+education:
+  - degree: Certificat de troisième cycle en microélectronique et semi-conducteurs
+    institution: Purdue University (en ligne)
+    year: "2025–2026"
+    start: 2025-01-01
+    end: 2026-01-01
+    summary: |
+      12 crédits, GPA 3,75/4,0. Conception CMOS analogique, conception VLSI MOS, conception et systèmes RF, systèmes embarqués.
+  - degree: Programme de certification internationale d'enseignant en ingénierie (Ing.Paed.IGIP)
+    institution: PUCMM et Société internationale de pédagogie de l'ingénieur (IGIP)
+    year: "2025 – en cours"
+    start: 2025-01-01
+    summary: |
+      En cours : projet final à réaliser.
+  - degree: Doctorat en nanoélectronique et nanotechnologies
+    institution: Université Grenoble Alpes (thèse au CEA-Leti)
+    year: "2011–2014"
+    start: 2011-01-01
+    end: 2014-01-01
+    summary: |
+      Développement technologique et analyse d'un système multiphysique à base de NEMS co-intégrés avec du CMOS pour la détection de masse.
+    button:
+      text: Thèse
+      url: https://doi.org/10.70675/f541d62bzaa44z48d2za629ze197f4cc3a61
+      icon: hero/arrow-top-right-on-square
+  - degree: Master en physique, nanosciences et nanotechnologies
+    institution: Grenoble INP – Phelma
+    year: "2009–2011"
+    start: 2009-01-01
+    end: 2011-01-01
+    summary: |
+      Comprend un échange Erasmus en physique de l'ingénieur au Politecnico di Torino (2010).
+  - degree: Licence en sciences de l'ingénieur
+    institution: Grenoble INP – Phelma
+    year: "2006–2009"
+    start: 2006-01-01
+    end: 2009-01-01
+
+experience:
+  - role: Enseignant-chercheur
+    org: Pontificia Universidad Católica Madre y Maestra (PUCMM), Santiago de los Caballeros, République dominicaine
+    start: 2024-01-01
+    summary: |
+      Enseigne Électronique I (cours et TP) et le laboratoire de Systèmes électroniques linéaires. Conçoit des cours, des fiches de TP et des grilles d'évaluation, et anime des ateliers d'instrumentation et de simulation SPICE. Membre du Laboratoire de micro et nanofabrication et du projet Microchip Universitario. Membre de la Carrière nationale des chercheurs de République dominicaine (catégorie Adjoint).
+  - role: Ingénieur modélisation
+    org: Serma Technologies, Pessac, France
+    start: 2021-01-01
+    end: 2023-01-01
+    summary: |
+      Modélisation compacte de composants discrets et intégrés pour la simulation SPICE (ADS, PSPICE, Spectre ; modèles diode, MOS, BJT, BSIM3 et PSP) pour des applications sous radiations et spatiales. Amélioration des modèles fournisseurs et de l'outil d'extraction de paramètres.
+  - role: Ingénieur de recherche
+    org: LAAS-CNRS, Toulouse, France
+    start: 2016-01-01
+    end: 2021-01-01
+    summary: |
+      Conception, fabrication et caractérisation de capteurs sans fil et sans énergie embarquée pour environnements sévères : capteurs de pression à 23 GHz et dosimètres MEMS pour très fortes doses nucléaires, interrogés à distance par radar. Développement de procédés en salle blanche, bancs de test RF et radar ; responsable par intérim de la salle de caractérisation RF.
+  - role: Ingénieur de recherche (doctorat)
+    org: CEA-Leti, Grenoble, France
+    start: 2011-01-01
+    end: 2014-01-01
+    summary: |
+      Technologie 3D « above-IC » pour co-intégrer des résonateurs NEMS avec des circuits CMOS pour la détection de masse. Plus petite boucle auto-oscillante NEMS-CMOS de l'état de l'art (3 500 µm², 2014).
+
+skills:
+  - name: Micro et nanotechnologies
+    items:
+      - label: Microfabrication en salle blanche (plus de 700 heures)
+      - label: Intégration de procédés pour composants M/NEMS et CMOS
+      - label: Caractérisation des matériaux et des procédés
+  - name: Modélisation et simulation
+    items:
+      - label: Modélisation compacte SPICE (ADS, Spectre, PSPICE, IC-CAP, LTspice)
+      - label: Simulation multiphysique et électromagnétique (COMSOL, HFSS)
+      - label: Modélisation analytique de composants et conception de capteurs
+      - label: Outils de layout et de conception de CI (Cadence Virtuoso, CleWin)
+  - name: Caractérisation et instrumentation
+    items:
+      - label: Caractérisation électrique du DC à la RF (plus de 800 heures)
+      - label: Conception de bancs de test RF, radar et mécaniques
+      - label: Assemblage et mise en boîtier de capteurs
+  - name: Données et programmation
+    items:
+      - label: MATLAB, Python, Origin
+  - name: Projets et enseignement
+    items:
+      - label: Propositions techniques et financières, cahiers des charges
+      - label: Scrum (PSM I, PSPO I)
+      - label: Conception de cours, grilles d'évaluation et pédagogie active
+
+languages:
+  - name: Français
+    label: Langue maternelle
+  - name: Anglais
+    label: Professionnel complet
+  - name: Espagnol
+    label: Professionnel
+  - name: Italien
+    label: Intermédiaire
+  - name: Allemand
+    label: Notions
+
+awards:
+  - title: Carrière nationale des chercheurs de République dominicaine, catégorie Adjoint
+    awarder: République dominicaine
+    icon: hero/academic-cap
+  - title: Synopsys Digital IC Design Bootcamp
+    awarder: Synopsys, PUCMM
+    date: "2025-01-01"
+    icon: hero/cpu-chip
+  - title: Certifications Professional Scrum Master I et Product Owner I
+    awarder: Formation Scrum
+    date: "2024-01-01"
+    icon: hero/check-badge
