@@ -153,3 +153,13 @@ awards:
     date: "2021-01-01"
     summary: Formation en management (1 mois).
     icon: hero/briefcase
+  - title: Évaluateur de projets, FONDOCyT 2026
+    awarder: FONDOCyT, République dominicaine
+    date: "2026-01-01"
+    summary: Évaluation de propositions de projets de recherche.
+    icon: hero/clipboard-document-check
+  - title: Atelier d'instrumentation électronique (équipements Keysight du laboratoire)
+    awarder: PUCMM, organisé avec le comité étudiant CEIME
+    date: "2026-11-01"
+    summary: Atelier pratique pour 12 étudiants sur le multimètre, l'alimentation, le générateur de fonctions et l'oscilloscope.
+    icon: hero/wrench-screwdriver
