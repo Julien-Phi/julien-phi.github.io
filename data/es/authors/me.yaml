@@ -151,5 +151,15 @@ awards:
   - title: Certificación de gestión
     awarder: lecolefrancaise.fr
     date: "2021-01-01"
+  - title: Evaluador de proyectos, FONDOCyT 2026
+    awarder: FONDOCyT, República Dominicana
+    date: "2026-01-01"
+    summary: Evaluación de propuestas de proyectos de investigación.
+    icon: hero/clipboard-document-check
+  - title: Taller de instrumentación electrónica (equipos Keysight del laboratorio)
+    awarder: PUCMM, organizado con el comité estudiantil CEIME
+    date: "2026-11-01"
+    summary: Taller práctico para 12 estudiantes sobre el multímetro, la fuente de alimentación, el generador de funciones y el osciloscopio.
+    icon: hero/wrench-screwdriver
     summary: Curso de formación en gestión (1 mes).
     icon: hero/briefcase
