@@ -24,6 +24,27 @@ sections:
       - 1rem
       - 2.5rem
       - 1rem
+- block: markdown
+  content:
+    title: Lo que dicen mis estudiantes
+    text: |-
+      En 2026, mis estudiantes de Electrónica I y II (teoría y laboratorio) calificaron mi docencia con un promedio de 4.75/5 en 56 evaluaciones institucionales, con una progresión de 4.5 a 4.9 en tres ciclos; el 96 % volvería a tomar clase conmigo. Cada ciclo ajusto el curso a partir de sus comentarios.
+
+      > «Las diferentes maneras de evaluación me motivaron a enfocarme más en aprender de la clase que tratar de aprobar la materia.»
+
+      > «Pone proyectos y análisis de situaciones reales.»
+
+      > «Hacer el brainstorming al inicio de las clases es de mucha ayuda.»
+
+      *— Estudiantes de Electrónica I y II, 2026*
+  design:
+    columns: '1'
+    spacing:
+      padding:
+      - 2.5rem
+      - 1rem
+      - 2.5rem
+      - 1rem
 - block: features
   content:
     title: Formación en pedagogía universitaria y de la ingeniería
