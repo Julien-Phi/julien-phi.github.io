@@ -24,6 +24,27 @@ sections:
       - 1rem
       - 2.5rem
       - 1rem
+- block: markdown
+  content:
+    title: What my students say
+    text: |-
+      In 2026, my Electronics I and II students (lectures and labs) rated my teaching 4.75/5 on average across 56 institutional evaluations, rising from 4.5 to 4.9 over three terms; 96% would take another course with me. Each term, I adjust the course based on their feedback.
+
+      > "The different ways of being assessed motivated me to focus on learning rather than just passing."
+
+      > "He brings projects and analyses of real-world situations."
+
+      > "Starting each session with a brainstorm really helps."
+
+      *— Electronics I and II students, 2026 (translated from Spanish)*
+  design:
+    columns: '1'
+    spacing:
+      padding:
+      - 2.5rem
+      - 1rem
+      - 2.5rem
+      - 1rem
 - block: features
   content:
     title: Training in university and engineering pedagogy
