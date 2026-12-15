@@ -151,6 +151,8 @@ awards:
   - title: Certificación de gestión
     awarder: lecolefrancaise.fr
     date: "2021-01-01"
+    summary: Curso de formación en gestión (1 mes).
+    icon: hero/briefcase
   - title: Evaluador de proyectos, FONDOCyT 2026
     awarder: FONDOCyT, República Dominicana
     date: "2026-01-01"
