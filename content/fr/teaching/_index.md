@@ -26,17 +26,17 @@ sections:
       - 1rem
 - block: markdown
   content:
-    title: What my students say
+    title: Ce qu'en disent mes étudiants
     text: |-
-      In 2026, my Electronics I and II students (lectures and labs) rated my teaching 4.75/5 on average across 56 institutional evaluations, rising from 4.5 to 4.9 over three terms; 96% would take another course with me. Each term, I adjust the course based on their feedback.
+      En 2026, mes étudiants d'Electrónica I et II (théorie et laboratoire) ont évalué mon enseignement à 4,75/5 en moyenne sur 56 évaluations institutionnelles, avec une progression de 4,5 à 4,9 en trois cycles ; 96 % reprendraient un cours avec moi. À chaque cycle, j'ajuste le cours à partir de leurs commentaires.
 
-      > "The different ways of being assessed motivated me to focus on learning rather than just passing."
+      > « Les différentes façons d'évaluer m'ont poussé à chercher à apprendre plutôt qu'à seulement réussir. »
 
-      > "He brings projects and analyses of real-world situations."
+      > « Il propose des projets et l'analyse de situations réelles. »
 
-      > "Starting each session with a brainstorm really helps."
+      > « Commencer chaque séance par un brainstorming aide beaucoup. »
 
-      *— Electronics I and II students, 2026 (translated from Spanish)*
+      *— Étudiants d'Electrónica I et II, 2026 (traduit de l'espagnol)*
   design:
     columns: '1'
     spacing:
