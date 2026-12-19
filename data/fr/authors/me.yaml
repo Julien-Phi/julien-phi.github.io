@@ -136,6 +136,11 @@ languages:
     label: Notions
 
 awards:
+  - title: Proposition lauréate du Bono de Innovación Educativa
+    awarder: Centro de Desarrollo Profesoral, PUCMM
+    date: "2026-12-01"
+    summary: Étude de cas de pannes réelles avec échafaudage agile et coévaluation en Electrónica I (« Ingenieros de Diagnóstico »).
+    icon: hero/trophy
   - title: Carrière nationale des chercheurs de République dominicaine, catégorie Adjoint
     awarder: République dominicaine
     icon: hero/academic-cap
