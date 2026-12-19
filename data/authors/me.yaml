@@ -149,6 +149,11 @@ languages:
     label: Elementary
 
 awards:
+  - title: Propuesta ganadora del Bono de Innovación Educativa
+    awarder: Centro de Desarrollo Profesoral, PUCMM
+    date: "2026-12-01"
+    summary: «Ingenieros de Diagnóstico», estudio de caso de fallos reales con andamiaje ágil y coevaluación en Electrónica I.
+    icon: hero/trophy
   - title: National Research Career of the Dominican Republic, Adjunct category
     awarder: Dominican Republic
     icon: hero/academic-cap
