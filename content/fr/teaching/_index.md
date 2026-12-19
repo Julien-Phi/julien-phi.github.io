@@ -15,7 +15,7 @@ sections:
       - **Ateliers** d''instrumentation de laboratoire (banc Keysight) et de simulation SPICE avec LTspice.
 
 
-      **Mon approche.** Je veux que mes étudiants sachent calculer, simuler et dépanner de vrais circuits. Le temps de classe est consacré à la résolution de problèmes : vidéos et fiches méthode sur la plateforme préparent la séance (classe inversée), les études de cas d''ingénierie sont organisées en sprints avec des revues entre pairs, et un projet intégrateur clôt le semestre. Les fiches de TP sont repensées selon la Conception universelle de l''apprentissage (CUA).'
+      **Mon approche.** Je veux que mes étudiants sachent calculer, simuler et dépanner de vrais circuits. Le temps de classe est consacré à la résolution de problèmes : vidéos et fiches méthode sur la plateforme préparent la séance (classe inversée), les études de cas d''ingénierie sont organisées en sprints avec des revues entre pairs, et un projet intégrateur clôt le semestre. Les fiches de TP sont repensées selon la Conception universelle de l''apprentissage (CUA). Ce dispositif d'étude de cas a été retenu comme proposition lauréate du Bono de Innovación Educativa du Centro de Desarrollo Profesoral de la PUCMM (2026).'
   design:
     columns: '1'
     spacing:
