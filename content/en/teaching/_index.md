@@ -15,7 +15,7 @@ sections:
       - **Workshops** on laboratory instrumentation (Keysight bench) and SPICE simulation with LTspice.
 
 
-      **My approach.** I want students to be able to calculate, simulate and debug real circuits. Class time goes to problem solving: recordings and method sheets on the virtual campus prepare the session (flipped classroom), engineering case studies are organised in sprints with peer reviews, and an integrative project closes the semester. Laboratory guides are redesigned with Universal Design for Learning (UDL).'
+      **My approach.** I want students to be able to calculate, simulate and debug real circuits. Class time goes to problem solving: recordings and method sheets on the virtual campus prepare the session (flipped classroom), engineering case studies are organised in sprints with peer reviews, and an integrative project closes the semester. Laboratory guides are redesigned with Universal Design for Learning (UDL). This case-study design was selected as a winning proposal of the PUCMM Educational Innovation Award (Centro de Desarrollo Profesoral, 2026).'
   design:
     columns: '1'
     spacing:
