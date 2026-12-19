@@ -15,7 +15,7 @@ sections:
       - **Talleres** de instrumentación de laboratorio (banco Keysight) y de simulación SPICE con LTspice.
 
 
-      **Mi enfoque.** Quiero que mis estudiantes sepan calcular, simular y depurar circuitos reales. El tiempo de clase se dedica a resolver problemas: las grabaciones y las fichas metodológicas de la PVA preparan la sesión (aula invertida), los estudios de caso de ingeniería se organizan en sprints con auditorías entre pares y un proyecto integrador cierra el semestre. Las guías de laboratorio se rediseñan con el Diseño Universal para el Aprendizaje (DUA).'
+      **Mi enfoque.** Quiero que mis estudiantes sepan calcular, simular y depurar circuitos reales. El tiempo de clase se dedica a resolver problemas: las grabaciones y las fichas metodológicas de la PVA preparan la sesión (aula invertida), los estudios de caso de ingeniería se organizan en sprints con auditorías entre pares y un proyecto integrador cierra el semestre. Las guías de laboratorio se rediseñan con el Diseño Universal para el Aprendizaje (DUA). Este diseño de estudio de caso fue seleccionado como propuesta ganadora del Bono de Innovación Educativa del Centro de Desarrollo Profesoral de la PUCMM (2026).'
   design:
     columns: '1'
     spacing:
